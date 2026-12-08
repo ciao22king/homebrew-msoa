@@ -8,7 +8,7 @@ Homebrew tap for [MSoA](https://github.com/ciao22king/MSoA) — run apps and ins
 brew install ciao22king/msoa/msoa
 ```
 
-That tracks the latest tagged release (currently v0.1.1, macOS 10.13 or later).
+That tracks the latest tagged release (currently v0.1.2, macOS 10.13 or later).
 
 To follow `main` instead:
 
